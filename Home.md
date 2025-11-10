@@ -1,5 +1,3 @@
-Welcome to the Python wiki!
-
 PYTHON PROGRAMS
 
 '''PGMs IN CLASS'''
@@ -434,5 +432,4 @@ while i<=n:
     sum=sum+i
     i=i+1
 print(sum)
-
 
